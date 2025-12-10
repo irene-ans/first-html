@@ -1,0 +1,63 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root{
+    --color-primary: pink;
+}
+
+body{
+    font-family: "Poppins", sans-serif;
+  font-weight: 200;
+  font-style: normal;
+
+}
+
+h1{
+    margin-bottom: 20px;
+}
+
+.sub-text{
+    text-decoration: underline;
+    font-style: italic;
+    text-align: center;
+    color: violet;
+}
+
+#main-para{
+    line-height: 1.7;
+    font-size: larger;
+    font-style: inherit;
+}
+
+h2{
+    font-family: "Martel Sans", sans-serif;
+    font-weight: 200;
+    font-style: normal;
+}
+
+ul li{
+    margin-left: 20px;
+    text-decoration: underline;
+}
+
+img{
+    border-radius: 15%;
+}
+
+nav ul{
+    display: flex;
+    flex-direction: row;
+    gap: 50px;
+}
+
+nav ul li{
+    list-style: none;
+}
+
+nav ul li a{
+    text-decoration: none;
+    color: var(--color-text);
+}
